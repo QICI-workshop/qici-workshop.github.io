@@ -24,6 +24,20 @@
   margin-top: 10px;
   font-size: 14px;
 }
+.online-button { background: transparent; color: var(--green); }
+.online-button:hover { color: #fff; }
+#registration .section-content { min-width: 0; }
+.registration-help { margin: 8px 0 18px; font-size: 14px; overflow-wrap: anywhere; }
+.registration-form {
+  display: block;
+  width: 100%;
+  height: 850px;
+  border: 0;
+  border-radius: 6px;
+}
+@media (max-width: 600px) {
+  .registration-form { height: 990px; }
+}
 </style>
 <link rel="stylesheet" href="assets/header.css">
 </head>
@@ -36,7 +50,7 @@
   <a class="brand" href="#home">QICI Shanghai workshop</a>
 </div>
 <nav aria-label="Main navigation"><a href="#home">Home</a><a href="programme.html">Programme</a><a href="#organisers">Organizers</a><a href="#registration">Registration</a><a href="#contact">Contact</a></nav></div></header>
-<main class="wrap"><div class="heading" id="home"><div class="year">2026</div><h1>QICI Shanghai Workshop</h1><p class="organiser">Organized by <a href="https://qici.weebly.com/">QICI</a> and <a href="https://sh.cds.hku.hk/">HKU CDS (Shanghai)</a></p><dl class="facts"><div><dt>Date</dt><dd>December 15–17, 2026</dd></div><div><dt>Venue</dt><dd>Building 3, 2/F (AI Labs)<br><a href="https://sh.cds.hku.hk/">HKU CDS (Shanghai)</a> Campus, Zhangjiang, Shanghai<br><span lang="zh-CN">上海市浦东新区芳春路500号，香港大学张江基地<br>3号楼2楼人工智能实验室</span></dd></div></dl><div class="hero-actions"><a class="programme-button" href="programme.html">View programme <span aria-hidden="true">→</span></a><a class="calendar" href="programme.html#posters">Posters</a><a class="calendar" href="qici-2026.ics" download>Add to calendar</a></div></div>
+<main class="wrap"><div class="heading" id="home"><div class="year">2026</div><h1>QICI Shanghai Workshop</h1><p class="organiser">Organized by <a href="https://qici.weebly.com/">QICI</a> and <a href="https://sh.cds.hku.hk/">HKU CDS (Shanghai)</a></p><dl class="facts"><div><dt>Date</dt><dd>December 15–17, 2026</dd></div><div><dt>Venue</dt><dd>Building 3, 2/F (AI Labs)<br><a href="https://sh.cds.hku.hk/">HKU CDS (Shanghai)</a> Campus, Zhangjiang, Shanghai<br><span lang="zh-CN">上海市浦东新区芳春路500号，香港大学张江基地<br>3号楼2楼人工智能实验室</span></dd></div></dl><div class="hero-actions"><a class="programme-button" href="programme.html">View programme <span aria-hidden="true">→</span></a><a class="programme-button online-button" href="#registration">Attend online</a><a class="calendar" href="programme.html#posters">Posters</a><a class="calendar" href="qici-2026.ics" download>Add to calendar</a></div></div>
 <section id="about"><h2>About</h2><div class="section-content"><p class="about-text">The QICI Shanghai Workshop is organized by the <a href="https://qici.weebly.com/">Quantum Information and Computation Initiative (QICI)</a> and the <a href="https://sh.cds.hku.hk/">HKU School of Computing and Data Science (Shanghai)</a>. The workshop brings together researchers and students working on quantum information and computation to present recent results, discuss open problems, and exchange ideas. It aims to encourage scientific discussion and collaboration across the quantum information community.</p></div></section>
 <section id="invited-speakers"><h2>Invited speakers</h2><div class="section-content">
 <p>Nana Liu — Shanghai Jiao Tong University</p>
@@ -66,7 +80,21 @@
 <p>Longyun Chen — HKU QICI</p>
 <p>Zishen Li — HKU QICI</p>
 </div></section>
-<section id="registration"><h2>Registration</h2><div class="section-content"><p>Registration is closed.</p><p>If you need assistance, please contact <a href="mailto:longyun@connect.hku.hk">Longyun Chen</a>.</p></div></section>
+<section id="registration">
+  <h2>Registration</h2>
+  <div class="section-content">
+    <p>To <strong>attend online</strong>, register below. We will email you the Zoom link.</p>
+    <p>In-person registration is closed.</p>
+    <p class="registration-help">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfsSl3m-jcsUHPaq5iANpo7cyuQffi5xEhQgrY9sO4E9X6AKw/viewform">Open the form separately</a>.
+      If you cannot access Google Forms, email your name, affiliation and preferred email address to Longyun Chen at
+      <a href="mailto:longyun@connect.hku.hk?subject=QICI%20Shanghai%20Workshop%20%E2%80%94%20Online%20registration">longyun@connect.hku.hk</a>.
+    </p>
+    <iframe class="registration-form" title="QICI Shanghai Workshop online registration"
+      src="https://docs.google.com/forms/d/e/1FAIpQLSfsSl3m-jcsUHPaq5iANpo7cyuQffi5xEhQgrY9sO4E9X6AKw/viewform?embedded=true"
+      loading="lazy" referrerpolicy="no-referrer"></iframe>
+  </div>
+</section>
 <section id="contact"><h2>Contact</h2><div class="section-content"><p>Longyun Chen<br><a href="mailto:longyun@connect.hku.hk">longyun@connect.hku.hk</a></p></div></section>
 <section id="venue">
   <h2>Venue</h2>
