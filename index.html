@@ -43,6 +43,13 @@
 .lunch-link{display:inline-flex;align-items:center;gap:10px;padding:9px 17px;min-height:46px;border-radius:7px;background:#a43e1c;color:white;font:bold 16px/1.4 Arial,sans-serif;text-decoration:none}
 .lunch-link:hover,.lunch-link:focus-visible{background:#803014;text-decoration:none}
 @media(max-width:400px){.lunch-link{gap:5px;padding:9px 10px;font-size:14px}.event-row{flex-wrap:wrap}}
+.event-row{flex-wrap:wrap;gap:12px}
+.event-row .year{margin-right:auto}
+.wifi{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10px 14px;border-radius:7px;background:#e1efe9;color:var(--ink);font:14px/1.5 Arial,sans-serif}
+.wifi strong{display:flex;align-items:center;gap:7px;font-size:16px;color:var(--green)}
+.wifi code{font:bold 15px/1.4 monospace;user-select:all;-webkit-user-select:all}
+@media(max-width:1020px){.wifi{width:100%;justify-content:space-between}}
+@media(max-width:700px){.wifi{flex-direction:column;align-items:flex-start}.wifi span{max-width:100%}.wifi code{font-size:clamp(12px,3.85vw,15px)}}
 </style>
 <link rel="stylesheet" href="assets/header.css">
 </head>
@@ -56,7 +63,13 @@
 </div>
 <nav aria-label="Main navigation"><a href="#home">Home</a><a href="programme.html">Programme</a><a href="#organisers">Organizers</a><a href="#registration">Registration</a><a href="#contact">Contact</a></nav></div></header>
 <main class="wrap"><div class="heading" id="home"><div class="event-row"><div class="year">2026</div>
-<a class="lunch-link" href="lunch.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v6a4 4 0 0 0 8 0V2M7 2v20M20 22V2q-5 3-5 12h5"/></svg>Lunch (SCR) · <span lang="zh-CN">午餐指引</span> <span aria-hidden="true">→</span></a></div><h1>QICI Shanghai Workshop</h1><p class="organiser">Organized by <a href="https://qici.weebly.com/">QICI</a> and <a href="https://sh.cds.hku.hk/">HKU CDS (Shanghai)</a></p><dl class="facts"><div><dt>Date</dt><dd>December 15–17, 2026</dd></div><div><dt>Venue</dt><dd>Building 3, 2/F (AI Labs)<br><a href="https://sh.cds.hku.hk/">HKU CDS (Shanghai)</a> Campus, Zhangjiang, Shanghai<br><span lang="zh-CN">上海市浦东新区芳春路500号，香港大学张江基地<br>3号楼2楼人工智能实验室</span></dd></div></dl><div class="hero-actions"><a class="programme-button" href="programme.html">View programme <span aria-hidden="true">→</span></a><a class="programme-button online-button" href="#registration">Attend online</a><a class="calendar" href="programme.html#posters">Posters</a><a class="calendar" href="qici-2026.ics" download>Add to calendar</a></div></div>
+<a class="lunch-link" href="lunch.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v6a4 4 0 0 0 8 0V2M7 2v20M20 22V2q-5 3-5 12h5"/></svg>Lunch (SCR) · <span lang="zh-CN">午餐指引</span> <span aria-hidden="true">→</span></a>
+<aside class="wifi" aria-label="Workshop Wi-Fi" data-nosnippet>
+  <strong><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 8Q12 -1 22 8M5.5 12Q12 6 18.5 12M9 16Q12 13 15 16"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg>Wi-Fi · HKU-SH</strong>
+  <span>Use any username from<br><code>QICIworkshop01</code> to <code>QICIworkshop09</code></span>
+  <span>Password <code>Qici@123</code></span>
+</aside>
+</div><h1>QICI Shanghai Workshop</h1><p class="organiser">Organized by <a href="https://qici.weebly.com/">QICI</a> and <a href="https://sh.cds.hku.hk/">HKU CDS (Shanghai)</a></p><dl class="facts"><div><dt>Date</dt><dd>December 15–17, 2026</dd></div><div><dt>Venue</dt><dd>Building 3, 2/F (AI Labs)<br><a href="https://sh.cds.hku.hk/">HKU CDS (Shanghai)</a> Campus, Zhangjiang, Shanghai<br><span lang="zh-CN">上海市浦东新区芳春路500号，香港大学张江基地<br>3号楼2楼人工智能实验室</span></dd></div></dl><div class="hero-actions"><a class="programme-button" href="programme.html">View programme <span aria-hidden="true">→</span></a><a class="programme-button online-button" href="#registration">Attend online</a><a class="calendar" href="programme.html#posters">Posters</a><a class="calendar" href="qici-2026.ics" download>Add to calendar</a></div></div>
 <section id="about"><h2>About</h2><div class="section-content"><p class="about-text">The QICI Shanghai Workshop is organized by the <a href="https://qici.weebly.com/">Quantum Information and Computation Initiative (QICI)</a> and the <a href="https://sh.cds.hku.hk/">HKU School of Computing and Data Science (Shanghai)</a>. The workshop brings together researchers and students working on quantum information and computation to present recent results, discuss open problems, and exchange ideas. It aims to encourage scientific discussion and collaboration across the quantum information community.</p></div></section>
 <section id="invited-speakers"><h2>Invited speakers</h2><div class="section-content">
 <p>Nana Liu — Shanghai Jiao Tong University</p>
